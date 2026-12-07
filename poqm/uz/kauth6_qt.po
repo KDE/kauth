@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2008-05-30 17:29+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
+"PO-Revision-Date: 2026-12-06 17:43+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
@@ -23,6 +23,7 @@ msgstr ""
 msgctxt "KAuth::DBusHelperProxy|"
 msgid "DBus Backend error: service start %1 failed: %2"
 msgstr ""
+"DBus backend xatosi: %1 xizmatini işga tuşiriş muvaffaqiyatsiz tugadi: %2"
 
 #: backends/dbus/DBusHelperProxy.cpp:98
 #, qt-format
@@ -31,6 +32,8 @@ msgid ""
 "DBus Backend error: connection to helper failed. %1\n"
 "(application: %2 helper: %3)"
 msgstr ""
+"DBus backend xatosi: yordamçiga ulaniş muvaffaqiyatsiz tugadi. %1\n"
+"(ilova: %2 yordamçi: %3)"
 
 #: backends/dbus/DBusHelperProxy.cpp:134
 #, qt-format
@@ -39,23 +42,23 @@ msgid ""
 "DBus Backend error: could not contact the helper. Connection error: %1. "
 "Message error: %2"
 msgstr ""
+"DBus backend xatosi: yordamçi bilan boğlanib bölmadi. Ulaniş xatosi: %1. "
+"Xabar xatosi: %2"
 
 #: executejob.cpp:104
 msgctxt "KAuth::ExecuteJob|"
 msgid "Tried to start an invalid action"
-msgstr ""
+msgstr "Yaroqsiz amalni boşlaşga uriniş"
 
 #: executejob.cpp:122
-#, fuzzy
-#| msgid "Unknown encryption scheme."
 msgctxt "KAuth::ExecuteJob|"
 msgid "Unknown execution mode chosen"
-msgstr "Kodlash usuli notanish."
+msgstr "Nomaʼlum bajariliş rejimi tanlandi"
 
 #: executejob.cpp:171
 msgctxt "KAuth::ExecuteJob|"
 msgid "Unknown status for the authentication procedure"
-msgstr ""
+msgstr "Autentifikatsiya jarayoni uçun nomaʼlum holat"
 
 #: executejob.cpp:183
 msgctxt "KAuth::ExecuteJob|"
@@ -63,11 +66,13 @@ msgid ""
 "The current backend only allows helper authorization, but this action does "
 "not have a helper."
 msgstr ""
+"Joriy backend faqat yordamçi avtorizatsiyasiga ruxsat beradi, ammo bu amalda "
+"yordamçi yöq."
 
 #: executejob.cpp:191 executejob.cpp:215
 msgctxt "KAuth::ExecuteJob|"
 msgid "The backend does not specify how to authorize"
-msgstr ""
+msgstr "Backend qanday avtorizatsiya qilişni körsatmaydi"
 
 #, fuzzy
 #~| msgctxt "1: the i18n'ed system error code, from errno"
