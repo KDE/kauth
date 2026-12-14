@@ -51,7 +51,7 @@ set(KAUTH_HELPER_INSTALL_DIR "${KDE_INSTALL_LIBEXECDIR_KF}/kauth")
 
 ecm_set_disabled_deprecation_versions(
     QT 6.11.0
-    KF 6.32.0
+    KF 6.33.0
 )
 
 ecm_install_po_files_as_qm(poqm)
