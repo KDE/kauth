@@ -129,7 +129,7 @@ void Polkit1Backend::sendActivationToken(const QString &action, QWindow *window)
 
         const auto reply = QDBusConnection::sessionBus().asyncCall(methodCall);
         auto *watcher = new QDBusPendingCallWatcher(reply);
-        connect(watcher, &QDBusPendingCallWatcher::finished, [watcher, token, action] {
+        connect(watcher, &QDBusPendingCallWatcher::finished, watcher, [watcher, token, action] {
             watcher->deleteLater();
 
             QDBusPendingReply<> reply = *watcher;
