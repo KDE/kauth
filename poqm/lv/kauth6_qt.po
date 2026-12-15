@@ -8,13 +8,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008, 2010.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2009.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2024-01-20 16:34+0200\n"
-"Last-Translator: Māris Nartišs <maris.kde@gmail.com>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: \n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -30,7 +31,7 @@ msgstr ""
 #, qt-format
 msgctxt "KAuth::DBusHelperProxy|"
 msgid "DBus Backend error: service start %1 failed: %2"
-msgstr "DBus aizmugures kļūda: „service start %1“ izpilde nesekmīga: %2"
+msgstr "DBus aizmugursistēmas kļūda: „service start %1“ izpilde nesekmīga: %2"
 
 #: backends/dbus/DBusHelperProxy.cpp:98
 #, qt-format
@@ -39,7 +40,7 @@ msgid ""
 "DBus Backend error: connection to helper failed. %1\n"
 "(application: %2 helper: %3)"
 msgstr ""
-"DBus aizmugures kļūda: neizdevās sazināties ar palīgu. %1\n"
+"DBus aizmugursistēmas kļūda: neizdevās sazināties ar palīgu. %1\n"
 "(programma: %2 palīgs: %3)"
 
 #: backends/dbus/DBusHelperProxy.cpp:134
@@ -49,8 +50,8 @@ msgid ""
 "DBus Backend error: could not contact the helper. Connection error: %1. "
 "Message error: %2"
 msgstr ""
-"DBus aizmugures kļūda: neizdevās sazināties ar palīgu. Savienojuma kļūda: "
-"%1. Ziņojuma kļūda: %2"
+"DBus aizmugursistēmas kļūda: neizdevās sazināties ar palīgu. Savienojuma "
+"kļūda: %1. Ziņojuma kļūda: %2"
 
 #: executejob.cpp:104
 msgctxt "KAuth::ExecuteJob|"
@@ -65,7 +66,7 @@ msgstr "Izvēlēts nezināms izpildes režīms"
 #: executejob.cpp:171
 msgctxt "KAuth::ExecuteJob|"
 msgid "Unknown status for the authentication procedure"
-msgstr "Nezināms autorizācijas procedūras statuss"
+msgstr "Nezināms autentifikācijas procedūras statuss"
 
 #: executejob.cpp:183
 msgctxt "KAuth::ExecuteJob|"
@@ -73,13 +74,13 @@ msgid ""
 "The current backend only allows helper authorization, but this action does "
 "not have a helper."
 msgstr ""
-"Pašreizējā aizmugure atļauj autorizāciju vienīgi ar palīgiem, taču šai "
+"Pašreizējā aizmugursistēma atļauj autorizāciju vienīgi ar palīgiem, taču šai "
 "darbībai nav palīga."
 
 #: executejob.cpp:191 executejob.cpp:215
 msgctxt "KAuth::ExecuteJob|"
 msgid "The backend does not specify how to authorize"
-msgstr "Šī aizmugure nenorāda kā autorizēties"
+msgstr "Aizmugursistēma nenorāda, kā autorizēties"
 
 #, fuzzy
 #~| msgctxt "1: the i18n'ed system error code, from errno"
