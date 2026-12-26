@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: \n"
 "Language: lv\n"
@@ -23,8 +23,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Launchpad-Export-Date: 2007-11-22 17:44+0000\n"
 "X-Generator: Lokalize 22.12.3\n"
+"X-Launchpad-Export-Date: 2007-11-22 17:44+0000\n"
 "X-Qt-Contexts: true\n"
 
 #: backends/dbus/DBusHelperProxy.cpp:83
@@ -41,7 +41,7 @@ msgid ""
 "(application: %2 helper: %3)"
 msgstr ""
 "DBus aizmugursistēmas kļūda: neizdevās sazināties ar palīgu. %1\n"
-"(programma: %2 palīgs: %3)"
+"(lietotne: %2 palīgs: %3)"
 
 #: backends/dbus/DBusHelperProxy.cpp:134
 #, qt-format
@@ -83,8 +83,6 @@ msgid "The backend does not specify how to authorize"
 msgstr "Aizmugursistēma nenorāda, kā autorizēties"
 
 #, fuzzy
-#~| msgctxt "1: the i18n'ed system error code, from errno"
-#~| msgid "system error: %1"
 #~ msgctxt "KAuth::DBusHelperProxy|"
 #~ msgid ". Message error: "
 #~ msgstr "sistēmas kļūda: %1"
